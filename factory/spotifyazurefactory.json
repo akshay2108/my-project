@@ -1,0 +1,16 @@
+{
+	"name": "spotifyazurefactory",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "d3229726-dff8-4d5d-942b-c704ff6cd933",
+		"tenantId": "6c11d86a-f32f-4f12-832d-89c9c7da1a4d"
+	}
+}
